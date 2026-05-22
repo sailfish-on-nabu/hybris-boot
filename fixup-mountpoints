@@ -2423,14 +2423,11 @@ case "$DEVICE" in
             -e 's block/bootdevice/by-name/cust sda29 ' \
             -e 's block/bootdevice/by-name/dbg sda3 ' \
             -e 's block/bootdevice/by-name/ddr sdd4 ' \
-            -e 's block/bootdevice/by-name/devcfg_a sde17 ' \
-            -e 's block/bootdevice/by-name/devcfg_b sde40 ' \
+            -e 's block/bootdevice/by-name/devcfg sde17 ' \
             -e 's block/bootdevice/by-name/devinfo sda17 ' \
             -e 's block/bootdevice/by-name/dip sde57 ' \
             -e 's block/bootdevice/by-name/dsp sde12 ' \
-            -e 's block/bootdevice/by-name/dsp_b sde35 ' \
-            -e 's block/bootdevice/by-name/dtbo_a sde20 ' \
-            -e 's block/bootdevice/by-name/dtbo_b sde43 ' \
+            -e 's block/bootdevice/by-name/dtbo sde20 ' \
             -e 's block/bootdevice/by-name/ffu sda15 ' \
             -e 's block/bootdevice/by-name/frp sda9 ' \
             -e 's block/bootdevice/by-name/fsc sdf2 ' \
@@ -2442,28 +2439,22 @@ case "$DEVICE" in
             -e 's block/bootdevice/by-name/ifaa_b sde51 ' \
             -e 's block/bootdevice/by-name/imagefv_a sde24 ' \
             -e 's block/bootdevice/by-name/imagefv_b sde47 ' \
-            -e 's block/bootdevice/by-name/keymaster_a sde13 ' \
-            -e 's block/bootdevice/by-name/keymaster_b sde36 ' \
+            -e 's block/bootdevice/by-name/keymaster sde13 ' \
             -e 's block/bootdevice/by-name/keystore sda8 ' \
             -e 's block/bootdevice/by-name/limits sde2 ' \
             -e 's block/bootdevice/by-name/logdump sda26 ' \
             -e 's block/bootdevice/by-name/logfs sda14 ' \
-            -e 's block/bootdevice/by-name/mdtp_a sde27 ' \
-            -e 's block/bootdevice/by-name/mdtp_b sde50 ' \
-            -e 's block/bootdevice/by-name/mdtpsecapp_a sde26 ' \
-            -e 's block/bootdevice/by-name/mdtpsecapp_b sde49 ' \
+            -e 's block/bootdevice/by-name/mdtp sde27 ' \
+            -e 's block/bootdevice/by-name/mdtpsecapp sde26 ' \
             -e 's block/bootdevice/by-name/metadata sda19 ' \
             -e 's block/bootdevice/by-name/minidump sda27 ' \
             -e 's block/bootdevice/by-name/misc sda11 ' \
             -e 's block/bootdevice/by-name/modem sde9 ' \
-            -e 's block/bootdevice/by-name/modem_b sde32 ' \
             -e 's block/bootdevice/by-name/modemst1 sdf5 ' \
             -e 's block/bootdevice/by-name/modemst2 sdf6 ' \
             -e 's block/bootdevice/by-name/msadp sde5 ' \
-            -e 's block/bootdevice/by-name/multiimgoem_a sde22 ' \
-            -e 's block/bootdevice/by-name/multiimgoem_b sde45 ' \
-            -e 's block/bootdevice/by-name/multiimgqti_a sde23 ' \
-            -e 's block/bootdevice/by-name/multiimgqti_b sde46 ' \
+            -e 's block/bootdevice/by-name/multiimgoem sde22 ' \
+            -e 's block/bootdevice/by-name/multiimgqti sde23 ' \
             -e 's block/bootdevice/by-name/oem_misc1 sda18 ' \
             -e 's block/bootdevice/by-name/oops sda16 ' \
             -e 's block/bootdevice/by-name/persist sdf7 ' \
@@ -2480,24 +2471,17 @@ case "$DEVICE" in
             -e 's block/bootdevice/by-name/super sda23 ' \
             -e 's block/bootdevice/by-name/switch sda1 ' \
             -e 's block/bootdevice/by-name/toolsfv sde62 ' \
-            -e 's block/bootdevice/by-name/tz_a sde7 ' \
-            -e 's block/bootdevice/by-name/tz_b sde30 ' \
-            -e 's block/bootdevice/by-name/uefisecapp_a sde21 ' \
-            -e 's block/bootdevice/by-name/uefisecapp_b sde44 ' \
+            -e 's block/bootdevice/by-name/tz sde7 ' \
+            -e 's block/bootdevice/by-name/uefisecapp sde21 ' \
             -e 's block/bootdevice/by-name/uefivarstore sde54 ' \
             -e 's block/bootdevice/by-name/userdata sda31 ' \
-            -e 's block/bootdevice/by-name/vbmeta_a sde19 ' \
-            -e 's block/bootdevice/by-name/vbmeta_b sde42 ' \
-            -e 's block/bootdevice/by-name/vbmeta_system_a sda24 ' \
-            -e 's block/bootdevice/by-name/vbmeta_system_b sda25 ' \
+            -e 's block/bootdevice/by-name/vbmeta sde19 ' \
+            -e 's block/bootdevice/by-name/vbmeta_system sda24 ' \
             -e 's block/bootdevice/by-name/vbmeta_vendor sde53 ' \
-            -e 's block/bootdevice/by-name/vendor_boot_a sde25 ' \
-            -e 's block/bootdevice/by-name/vendor_boot_b sde48 ' \
+            -e 's block/bootdevice/by-name/vendor_boot sde25 ' \
             -e 's block/bootdevice/by-name/vm-data sda12 ' \
-            -e 's block/bootdevice/by-name/xbl_a sdb2 ' \
-            -e 's block/bootdevice/by-name/xbl_b sdc2 ' \
-            -e 's block/bootdevice/by-name/xbl_config_a sdb1 ' \
-            -e 's block/bootdevice/by-name/xbl_config_b sdc1 ' \
+            -e 's block/bootdevice/by-name/xbl sdb2 ' \
+            -e 's block/bootdevice/by-name/xbl_config sdb1 ' \
             "$@"
         ;;
 
